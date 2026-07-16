@@ -1,0 +1,61 @@
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\habit tracker.exe
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\habit tracker.deps.json
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\habit tracker.runtimeconfig.json
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\habit tracker.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\habit tracker.pdb
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\App.g.cs
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker_MarkupCompile.cache
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker_MarkupCompile.lref
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\MainWindow.baml
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.g.resources
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.AssemblyInfoInputs.cache
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.AssemblyInfo.cs
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.csproj.CoreCompileInputs.cache
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\refint\habit tracker.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.pdb
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.genruntimeconfig.cache
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\ref\habit tracker.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tracker.csproj.AssemblyReference.cache
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\UI\CustomMessageBox.baml
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\UI\CustomMessageBox.g.cs
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\App.baml
+D:\Desktop\5th Semester\Advanced programming\semester project\Habit tracker\habit tracker\obj\Debug\net10.0-windows\habit tr.17188CBA.Up2Date
